@@ -1,0 +1,223 @@
+h2{
+    border: 5px solid #4e0707;
+    font-family: serif;
+    color: #758d97;
+    text-align: center;
+    padding: 10px;
+    display: inline-block;
+     transition: all 0.5s ease;
+     background-color: #c7c3c3;
+     transform: scale(1.1);
+     justify-items: flex-start;
+     gap: 10px;
+    
+    
+    
+}
+p{
+    font-family: 'Arial';
+    color:rgb(0, 0, 0);
+    font-size: 1rem;
+    text-align: center;
+     transition: all 0.5s ease;
+     background-color: #9b8a96;
+     transform: scale(1.1);
+    padding : 10px;
+    background-color: #be77ac;
+    display: inline-flex;
+     transition: all 0.5s ease;
+     flex-direction: column;
+        align-items: center;
+        gap: 10px;
+     
+}
+
+tr {
+    background-color: #474545;
+    font-family: 'Arial';
+    text-align: center;
+    padding : 10px;
+}
+
+table {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid #000000;
+    border-collapse: collapse;
+}
+
+.sidebar {
+    display: flex;
+    background-color: #000000;
+    padding: 15px;
+    font-family: 'Arial';
+    font-size: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.download {
+    background-color: #dac9c9;
+    color: rgb(112, 19, 19);
+    padding: 10px 20px;
+     transition: all 2.0s ease;
+     background-color: #c71491;
+     transform: scale(1.1);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;
+    margin: 10px 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding : 5px;
+    position: fixed;
+    transform: rotate(0deg);
+
+    download:hover {
+        background-color: #3f0909;
+         transform: scale(1.1) rotate(10deg);
+    }
+}
+
+#outer-box {
+    border: 2px solid #000000;
+    padding: 20px;
+    margin: 20px;
+    font-family: 'Arial';
+    background-color: #686b64;
+}
+    
+.inner-box {
+    border: 2px solid #2e0e0e;
+    padding: 20px;
+    margin: 20px;
+    background-color: #35bb0c;
+}
+
+h1 {
+    border: 3px solid #ddcece;
+    font-family: serif;
+    color: #947070;
+    text-align: center;
+    font-size: 2.5rem;
+    padding: 10px;
+    position: sticky;
+    display: grid;
+    transition: all 0.5s ease;
+        background-color: #c7abab;
+        transform: scale(1.1);
+        justify-items: center;
+        gap: 10px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+@media (max-width: 1601px) {
+    body {
+        background-color: #200202;
+    }
+}
+
+@media (min-width: 1201px) and (max-width: 1600px) {
+    body {
+        background-color: #c74141;
+    }
+}
+
+@media (max-width: 481px) and (max-width: 1200px) {
+    body {
+        background-color: #dfcbcb;
+        
+    }
+}
+
+p2 {
+    font-family: serif;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+     transition: all 0.5s ease;
+}
+
+p2:hover {
+    transform: rotate(10deg) scale(1.1);
+}
+
+p3 {
+    font-family: 'Arial';
+    color:rgb(0, 0, 0);
+    font-size: 1rem;
+    text-align: center;
+   transition: all 0.5s ease;
+    background-color: #9b8a96;
+    transform: scale();
+    
+}
+
+p3:hover {
+    background-color: #07920e;
+    transform: rotate(10deg) scale(1.1);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    flex-grow: 1;
+    flex-wrap: wrap;
+    padding: 10px;
+
+    
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #ff0000;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    justify-content: center;
+    align-items: center;
+}
+
+grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+     transition: all 0.5s ease;
+     background-color: #c74141;
+     transform: scale(1.1);
+     justify-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 10px;
+    flex-grow: 1;
+    grid-column: span 2;
+}
+
+footer {
+    text-align: center;
+    flex-wrap: wrap;
+    
+    color: #ffffff;
+    position: fixed;
+    bottom: 0;
+       
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #000000;
+    padding: 10px;
+    transition: all 0.5s ease;
+}
